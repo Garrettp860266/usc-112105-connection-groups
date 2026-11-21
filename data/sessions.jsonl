@@ -1,0 +1,16 @@
+{"session":"craft-0","series":"craft","host":"field","day":"2026-08-03","complete":true}
+{"session":"craft-1","series":"craft","host":"hall","day":"2026-08-09","complete":true}
+{"session":"craft-2","series":"craft","host":"school","day":"2026-08-15","complete":false}
+{"session":"craft-3","series":"craft","host":"field","day":"2026-08-21","complete":true}
+{"session":"walk-0","series":"walk","host":"field","day":"2026-08-03","complete":true}
+{"session":"walk-1","series":"walk","host":"hall","day":"2026-08-09","complete":true}
+{"session":"walk-2","series":"walk","host":"school","day":"2026-08-15","complete":false}
+{"session":"walk-3","series":"walk","host":"field","day":"2026-08-21","complete":true}
+{"session":"stories-0","series":"stories","host":"field","day":"2026-08-03","complete":true}
+{"session":"stories-1","series":"stories","host":"hall","day":"2026-08-09","complete":true}
+{"session":"stories-2","series":"stories","host":"school","day":"2026-08-15","complete":false}
+{"session":"stories-3","series":"stories","host":"field","day":"2026-08-21","complete":true}
+{"session":"together-0","series":"together","host":"field","day":"2026-08-03","complete":true}
+{"session":"together-1","series":"together","host":"hall","day":"2026-08-09","complete":true}
+{"session":"together-2","series":"together","host":"school","day":"2026-08-15","complete":true}
+{"session":"together-3","series":"together","host":"field","day":"2026-08-21","complete":true}

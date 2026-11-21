@@ -1,0 +1,61 @@
+{
+  "residents": [
+    "resident",
+    "ward",
+    "availability",
+    "old_group",
+    "allowed_channels",
+    "introduce"
+  ],
+  "sessions": [
+    "session",
+    "series",
+    "host",
+    "day",
+    "complete"
+  ],
+  "attendance": [
+    "attendance",
+    "session",
+    "token",
+    "candidates",
+    "time_kind",
+    "observation",
+    "pair_label"
+  ],
+  "relationship_reports": [
+    "report",
+    "a",
+    "b",
+    "state",
+    "effective",
+    "seen_on",
+    "target"
+  ],
+  "permission_updates": [
+    "revision",
+    "resident",
+    "effective",
+    "seen_on",
+    "allowed_channels",
+    "introduce"
+  ],
+  "next_sessions": [
+    "session",
+    "plan",
+    "site",
+    "time_kind",
+    "capacity",
+    "requires_host",
+    "allowed_ward"
+  ],
+  "invite_history": [
+    "update",
+    "invitation",
+    "session",
+    "resident",
+    "role",
+    "state",
+    "received_on"
+  ]
+}

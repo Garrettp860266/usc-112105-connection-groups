@@ -1,0 +1,5 @@
+{"session":"n1","plan":"small","site":"field","time_kind":"am","capacity":5,"requires_host":true,"allowed_ward":["north","lake"]}
+{"session":"n2","plan":"small","site":"hall","time_kind":"pm","capacity":7,"requires_host":false,"allowed_ward":["lake","south"]}
+{"session":"n3","plan":"shared","site":"school","time_kind":"am","capacity":8,"requires_host":true,"allowed_ward":["north","south"]}
+{"session":"n4","plan":"shared","site":"hall","time_kind":"pm","capacity":4,"requires_host":true,"allowed_ward":["north","south"]}
+{"session":"n5","plan":"shared","site":"field","time_kind":"am","capacity":5,"requires_host":true,"allowed_ward":["north","lake"]}
